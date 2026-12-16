@@ -1,6 +1,6 @@
 cask "jobsdone" do
-  version "1.8.0"
-  sha256 "599bef1d8a8af1de92a07ba0981ed68d476f5f1a8a0a81366dc7b80ac2b67b51"
+  version "1.9.0"
+  sha256 "a9c3b354f742d2920cccda9f81e2be040e7ab99739c48e845e23435bb932c9fc"
 
   url "https://github.com/petzkod5/JobsDone/releases/download/v#{version}/JobsDone-#{version}-universal.zip"
   name "Job’s Done"
